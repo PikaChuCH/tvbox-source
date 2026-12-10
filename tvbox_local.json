@@ -5054,7 +5054,8 @@
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1
+      "changeable": 1,
+      "jar": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/spider/hg_guard.txt;md5;fa149671d3bfb3a718b98c77f47cef45"
     },
     {
       "key": "Anime1",
@@ -5220,7 +5221,8 @@
       "changeable": 0,
       "style": {
         "type": "list"
-      }
+      },
+      "jar": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/spider/hg_guard.txt;md5;fa149671d3bfb3a718b98c77f47cef45"
     },
     {
       "key": "88",
@@ -6305,7 +6307,8 @@
       "group": "短剧",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "jar": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/spider/hg_guard.txt;md5;fa149671d3bfb3a718b98c77f47cef45"
     },
     {
       "key": "cy_hongguo_bak",
@@ -6315,7 +6318,8 @@
       "group": "短剧",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "jar": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/spider/hg_guard.txt;md5;fa149671d3bfb3a718b98c77f47cef45"
     },
     {
       "key": "cy_agekkk",
@@ -13305,7 +13309,8 @@
       "changeable": 0,
       "style": {
         "type": "list"
-      }
+      },
+      "jar": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/spider/hg_guard.txt;md5;fa149671d3bfb3a718b98c77f47cef45"
     },
     {
       "key": "比赛回放",
@@ -13318,7 +13323,8 @@
       "changeable": 0,
       "style": {
         "type": "list"
-      }
+      },
+      "jar": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/spider/hg_guard.txt;md5;fa149671d3bfb3a718b98c77f47cef45"
     },
     {
       "key": "一直播",
@@ -13334,7 +13340,8 @@
       "style": {
         "type": "rect",
         "ratio": 1.597
-      }
+      },
+      "jar": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/spider/hg_guard.txt;md5;fa149671d3bfb3a718b98c77f47cef45"
     },
     {
       "key": "巨量",
