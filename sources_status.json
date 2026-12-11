@@ -1,232 +1,427 @@
-[
-  {
-    "name": "肥猫",
-    "url": "https://6296.kstore.vip/facat.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 40,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
+{
+  "date": "2026-12-11",
+  "checked_at": "2026-12-11T03:05:08+00:00",
+  "sources": [
+    {
+      "name": "肥猫",
+      "url": "https://6296.kstore.vip/facat.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 40,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "王二小",
+      "url": "https://d.kstore.dev/download/9280/wex.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 97,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "老刘备",
+      "url": "https://raw.liucn.cc/box/m.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 234,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 62,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": "",
+      "note": "first attempt timed out mid-transfer; retry ok"
+    },
+    {
+      "name": "饭太硬",
+      "url": "http://www.饭太硬.net/tv",
+      "kind": "single",
+      "http_status": 200,
+      "ok": false,
+      "sites_count": 0,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "小盒子单仓",
+      "url": "http://xhztv.top/xhz",
+      "kind": "single",
+      "http_status": 0,
+      "ok": false,
+      "sites_count": 0,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": "curl: (52) Empty reply from server",
+      "note": "retry: transfer closed early / truncated JSON, still unusable"
+    },
+    {
+      "name": "刺桐娱乐",
+      "url": "https://www.cttv.vip/ys/json/ctys.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 126,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "高天流云",
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 298,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "拾光多仓",
+      "url": "http://xmbjm.fh4u.org/dc.txt",
+      "kind": "multi",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 54,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "挺好多仓",
+      "url": "http://ztha.top/TVBox/GYCK.json",
+      "kind": "multi",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 32,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "小盒子多仓",
+      "url": "https://jihulab.com/z-blog/xh2/-/raw/main/t3.json",
+      "kind": "multi",
+      "http_status": 403,
+      "ok": false,
+      "sites_count": 0,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "ttkx",
+      "url": "https://raw.githubusercontent.com/tmoom/ttkx/main/t.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 126,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "tmoom-xh",
+      "url": "https://raw.githubusercontent.com/tmoom/xh/main/t.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 90,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "小鱼",
+      "url": "https://6800.kstore.vip/fish.json",
+      "kind": "single",
+      "http_status": 401,
+      "ok": false,
+      "sites_count": 0,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "jigedos",
+      "url": "https://raw.githubusercontent.com/jigedos/1024/master/jsm.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 46,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "jundie",
+      "url": "http://home.jundie.top:81/TVBox/yosakoi.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 49,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "mdxgh",
+      "url": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json",
+      "kind": "single",
+      "http_status": 403,
+      "ok": false,
+      "sites_count": 0,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "何诚茶锈",
+      "url": "https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 68,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "noimank",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 64,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "宝盒",
+      "url": "http://宝盒接口.top",
+      "kind": "single",
+      "http_status": 200,
+      "ok": false,
+      "sites_count": 0,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "聚合多仓(jovian)",
+      "url": "https://tvbox.souljian.cn/output/multi.json",
+      "kind": "multi",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 20,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "聚合单仓(jovian)",
+      "url": "https://tvbox.souljian.cn/output/all.json",
+      "kind": "single",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 1708,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    },
+    {
+      "name": "聚合xycvip",
+      "url": "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/%E5%A4%9A%E4%BB%93%E8%AE%A2%E9%98%85.json",
+      "kind": "multi",
+      "http_status": 200,
+      "ok": true,
+      "sites_count": 18,
+      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "error": ""
+    }
+  ],
+  "extra_projects": {
+    "amygoTV/MyTV": {
+      "YSCSites": {
+        "url": "https://gcore.jsdelivr.net/gh/amygoTV/MyTV@master/YSCSites.json",
+        "http_status": 200,
+        "ok": true,
+        "error": "",
+        "sites": 24,
+        "lives": 2
+      },
+      "TVLives": {
+        "url": "https://gcore.jsdelivr.net/gh/amygoTV/MyTV@master/TVLives_v2.m3u",
+        "http_status": 200,
+        "ok": true,
+        "channels": 89,
+        "error": ""
+      },
+      "multi_index": {
+        "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/aizheteng_v2.json",
+        "http_status": 200,
+        "ok": true,
+        "error": "",
+        "urls": 9
+      }
+    },
+    "hebijunge影视仓专版": {
+      "recommended": {
+        "ghproxy": {
+          "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/yingcang/video-recommended.json",
+          "http_status": 0,
+          "ok": false,
+          "error": "curl: (28) Operation timed out after 15002 milliseconds with 0 bytes received"
+        },
+        "raw": {
+          "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/yingcang/video-recommended.json",
+          "http_status": 200,
+          "ok": true,
+          "error": "",
+          "sites": 4,
+          "lives": 0,
+          "parses": 0
+        }
+      },
+      "full": {
+        "ghproxy": {
+          "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/yingcang/video-full.json",
+          "http_status": 0,
+          "ok": false,
+          "error": "curl: (28) Operation timed out after 15002 milliseconds with 0 bytes received"
+        },
+        "raw": {
+          "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/yingcang/video-full.json",
+          "http_status": 200,
+          "ok": true,
+          "error": "",
+          "sites": 149,
+          "lives": 0,
+          "parses": 0
+        },
+        "used": "raw"
+      }
+    },
+    "YiMing918/ym-tvbox": {
+      "main": {
+        "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
+        "http_status": 200,
+        "ok": true,
+        "error": "",
+        "sites": 219,
+        "lives": 8,
+        "parses": 23,
+        "ads": 63
+      }
+    }
   },
-  {
-    "name": "王二小",
-    "url": "https://d.kstore.dev/download/9280/wex.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 97,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
+  "aggregators": {
+    "note": "compared config/sources.json of jovian-zhibai/tvbox-sync-config and xycvip/tvbox-ysc-config vs yesterday snapshot",
+    "jovian": {
+      "count": 20,
+      "added": []
+    },
+    "xycvip": {
+      "count": 9,
+      "updated_at": "2026-12-11 00:46:36",
+      "added": []
+    }
   },
-  {
-    "name": "老刘备",
-    "url": "https://raw.liucn.cc/box/m.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 234,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "小马",
-    "url": "https://szyyds.cn/tv/x.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 62,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "饭太硬",
-    "url": "http://www.饭太硬.net/tv",
-    "kind": "single",
-    "http_status": 200,
-    "ok": false,
-    "sites_count": 0,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "小盒子单仓",
-    "url": "http://xhztv.top/xhz",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 54,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "刺桐娱乐",
-    "url": "https://www.cttv.vip/ys/json/ctys.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 126,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "高天流云",
-    "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 298,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "拾光多仓",
-    "url": "http://xmbjm.fh4u.org/dc.txt",
-    "kind": "multi",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 54,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "挺好多仓",
-    "url": "http://ztha.top/TVBox/GYCK.json",
-    "kind": "multi",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 32,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "小盒子多仓",
-    "url": "https://jihulab.com/z-blog/xh2/-/raw/main/t3.json",
-    "kind": "multi",
-    "http_status": 403,
-    "ok": false,
-    "sites_count": 0,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "ttkx",
-    "url": "https://raw.githubusercontent.com/tmoom/ttkx/main/t.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 126,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "tmoom-xh",
-    "url": "https://raw.githubusercontent.com/tmoom/xh/main/t.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 90,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "小鱼",
-    "url": "https://6800.kstore.vip/fish.json",
-    "kind": "single",
-    "http_status": 401,
-    "ok": false,
-    "sites_count": 0,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "jigedos",
-    "url": "https://raw.githubusercontent.com/jigedos/1024/master/jsm.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 46,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "jundie",
-    "url": "http://home.jundie.top:81/TVBox/yosakoi.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 49,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "mdxgh",
-    "url": "https://jihulab.com/mdxgh/mdxgh/-/raw/main/md.json",
-    "kind": "single",
-    "http_status": 403,
-    "ok": false,
-    "sites_count": 0,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "何诚茶锈",
-    "url": "https://raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 68,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "noimank",
-    "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
-    "kind": "single",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 64,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "宝盒",
-    "url": "http://宝盒接口.top",
-    "kind": "single",
-    "http_status": 200,
-    "ok": false,
-    "sites_count": 0,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "聚合多仓(jovian)",
-    "url": "https://tvbox.souljian.cn/output/multi.json",
-    "kind": "multi",
-    "http_status": 404,
-    "ok": false,
-    "sites_count": 0,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "聚合单仓(jovian)",
-    "url": "https://tvbox.souljian.cn/output/all.json",
-    "kind": "single",
-    "http_status": 404,
-    "ok": false,
-    "sites_count": 0,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
-  },
-  {
-    "name": "聚合xycvip",
-    "url": "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/%E5%A4%9A%E4%BB%93%E8%AE%A2%E9%98%85.json",
-    "kind": "multi",
-    "http_status": 200,
-    "ok": true,
-    "sites_count": 18,
-    "checked_at": "2026-12-10T03:05:41.782+00:00",
-    "error": ""
+  "build": {
+    "built_from": "jovian all.json + 3 extra projects",
+    "sites": 1757,
+    "lives": 47,
+    "parses": 214,
+    "ads": 65,
+    "merge_extra": {
+      "before": {
+        "sites": 1708,
+        "lives": 43,
+        "parses": 211,
+        "ads": 65
+      },
+      "projects": {
+        "amygoTV/MyTV": {
+          "sites_added": 4,
+          "sites_skipped_dup_api": 20,
+          "keys_renamed": 2,
+          "lives_added": 2,
+          "parses_added": 0,
+          "ads_added": 0
+        },
+        "hebijunge影视仓专版": {
+          "sites_added": 38,
+          "sites_skipped_dup_api": 111,
+          "keys_renamed": 5,
+          "lives_added": 0,
+          "parses_added": 0,
+          "ads_added": 0
+        },
+        "YiMing918/ym-tvbox": {
+          "sites_added": 7,
+          "sites_skipped_dup_api": 212,
+          "keys_renamed": 0,
+          "lives_added": 2,
+          "parses_added": 3,
+          "ads_added": 0
+        }
+      },
+      "after": {
+        "sites": 1757,
+        "lives": 47,
+        "parses": 214,
+        "ads": 65
+      }
+    },
+    "jar_audit": {
+      "sites_total": 1757,
+      "origin_unknown": 7,
+      "rel_paths_fixed_sites": 0,
+      "jar_assigned": 102,
+      "ok_has_jar": 892,
+      "ok_class_in_topjar": 167,
+      "ok_cms_or_other": 532,
+      "unfixable_count": 166,
+      "combined_today": {
+        "rel_paths_fixed_passes": [
+          9,
+          164,
+          117,
+          0
+        ],
+        "jar_assigned_passes": [
+          411,
+          131,
+          102
+        ],
+        "note": "pass1 in build; pass2 rel_base trace; pass3 nested ext; pass4 prefer non-jovian origin. Final unfixable from last pass."
+      }
+    },
+    "quality": {
+      "cms_total": 137,
+      "cms_ok": 19,
+      "top5": [
+        {
+          "name": "360资源 [1080P·慢]",
+          "height": 1280,
+          "kbps_speed": 379
+        },
+        {
+          "name": "360采集 [1080P·慢]",
+          "height": 1280,
+          "kbps_speed": 331
+        },
+        {
+          "name": "大众 [1080P·慢]",
+          "height": 1280,
+          "kbps_speed": 292
+        },
+        {
+          "name": "360资源 [1080P·慢]",
+          "height": 1280,
+          "kbps_speed": 291
+        },
+        {
+          "name": "360资源刺桐 [1080P·慢]",
+          "height": 1280,
+          "kbps_speed": 278
+        }
+      ]
+    }
   }
-]
+}
