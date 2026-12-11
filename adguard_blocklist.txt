@@ -1,14 +1,11 @@
 ! Title: TVBox Ads Blocklist
 ! Description: 从 TVBox 聚合源 ads 字段合并的广告域名黑名单
-! Updated: 2026-12-11 03:05:39 +0000
+! Updated: 2026-12-11 16:19:35 +0800
 ! Count: 64
 ||static-mozai.4gtv.tv^
 ||mozai.4gtv.tv^
 ||pv.vipwm.cc^
-||iqiyi.hbuioo.com^
-||vip.ffzyad.com^
-||wan.51img1.com^
-||lf1-cdn-tos.bytegoofy.com^
+||s3t3d2y8.afcdn.net^
 ||mimg.0c1q0l.cn^
 ||www.googletagmanager.com^
 ||www.google-analytics.com^
@@ -65,4 +62,7 @@
 ||qiu.xixiqiu.com^
 ||cdnjs.hnfenxun.com^
 ||cms.qdwght.com^
-||s3t3d2y8.afcdn.net^
+||lf1-cdn-tos.bytegoofy.com^
+||iqiyi.hbuioo.com^
+||vip.ffzyad.com^
+||wan.51img1.com^
