@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "checked_at": "2026-12-11T03:05:08+00:00",
+  "date": "2026-12-12",
+  "checked_at": "2026-12-12T03:04:25+00:00",
   "sources": [
     {
       "name": "肥猫",
@@ -9,7 +9,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 40,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -19,7 +19,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 97,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -29,7 +29,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 234,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -39,9 +39,9 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 62,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": "",
-      "note": "first attempt timed out mid-transfer; retry ok"
+      "note": "first attempt timed out; retry ok"
     },
     {
       "name": "饭太硬",
@@ -50,18 +50,18 @@
       "http_status": 200,
       "ok": false,
       "sites_count": 0,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
       "name": "小盒子单仓",
       "url": "http://xhztv.top/xhz",
       "kind": "single",
-      "http_status": 0,
+      "http_status": 200,
       "ok": false,
       "sites_count": 0,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
-      "error": "curl: (52) Empty reply from server",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
+      "error": "curl: (18) transfer closed with 2108 bytes remaining to read",
       "note": "retry: transfer closed early / truncated JSON, still unusable"
     },
     {
@@ -71,7 +71,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 126,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -81,7 +81,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 298,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -91,7 +91,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 54,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -101,7 +101,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 32,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -111,7 +111,7 @@
       "http_status": 403,
       "ok": false,
       "sites_count": 0,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -121,7 +121,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 126,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -131,7 +131,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 90,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -141,7 +141,7 @@
       "http_status": 401,
       "ok": false,
       "sites_count": 0,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -151,7 +151,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 46,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -161,7 +161,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 49,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -171,7 +171,7 @@
       "http_status": 403,
       "ok": false,
       "sites_count": 0,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -181,7 +181,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 68,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -191,7 +191,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 64,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -201,7 +201,7 @@
       "http_status": 200,
       "ok": false,
       "sites_count": 0,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -211,7 +211,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 20,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -220,8 +220,8 @@
       "kind": "single",
       "http_status": 200,
       "ok": true,
-      "sites_count": 1708,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "sites_count": 1730,
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     },
     {
@@ -231,7 +231,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 18,
-      "checked_at": "2026-12-11T03:03:51.991+00:00",
+      "checked_at": "2026-12-12T03:03:06.430+00:00",
       "error": ""
     }
   ],
@@ -249,7 +249,7 @@
         "url": "https://gcore.jsdelivr.net/gh/amygoTV/MyTV@master/TVLives_v2.m3u",
         "http_status": 200,
         "ok": true,
-        "channels": 89,
+        "channels": 88,
         "error": ""
       },
       "multi_index": {
@@ -313,115 +313,93 @@
   "aggregators": {
     "note": "compared config/sources.json of jovian-zhibai/tvbox-sync-config and xycvip/tvbox-ysc-config vs yesterday snapshot",
     "jovian": {
-      "count": 20,
-      "added": []
+      "count": 21,
+      "added": [
+        "自动发现·ghproxy（单仓）"
+      ],
+      "new_source_check": {
+        "name": "自动发现·ghproxy（单仓）",
+        "listed_url": "https://ghproxy.net/https://raw.githubusercontent.com//yydfys/yydf/main/XYQTVBox/xyq.json",
+        "listed_url_result": "HTTP 500, not JSON",
+        "raw_url": "https://raw.githubusercontent.com/yydfys/yydf/main/XYQTVBox/xyq.json",
+        "raw_url_result": "HTTP 200, sites=126 lives=2 parses=135 ads=58",
+        "decision": "verified via raw origin; reported as new source, not yet added to daily checklist/merge pending Enoki confirmation"
+      }
     },
     "xycvip": {
       "count": 9,
-      "updated_at": "2026-12-11 00:46:36",
+      "updated_at": "2026-12-12 02:03:14",
       "added": []
     }
   },
-  "build": {
-    "built_from": "jovian all.json + 3 extra projects",
-    "sites": 1757,
-    "lives": 47,
-    "parses": 214,
+  "local_build": {
+    "sites": 1232,
+    "lives": 11,
+    "parses": 24,
     "ads": 65,
+    "adguard_rules": 64,
+    "built_from": "merge of 12 verified single sources + 3 extra projects",
     "merge_extra": {
       "before": {
-        "sites": 1708,
-        "lives": 43,
-        "parses": 211,
+        "sites": 1120,
+        "lives": 1,
+        "parses": 4,
         "ads": 65
       },
       "projects": {
         "amygoTV/MyTV": {
-          "sites_added": 4,
-          "sites_skipped_dup_api": 20,
+          "sites_added": 7,
+          "sites_skipped_dup_api": 17,
           "keys_renamed": 2,
           "lives_added": 2,
           "parses_added": 0,
           "ads_added": 0
         },
         "hebijunge影视仓专版": {
-          "sites_added": 38,
-          "sites_skipped_dup_api": 111,
+          "sites_added": 42,
+          "sites_skipped_dup_api": 107,
           "keys_renamed": 5,
           "lives_added": 0,
           "parses_added": 0,
           "ads_added": 0
         },
         "YiMing918/ym-tvbox": {
-          "sites_added": 7,
-          "sites_skipped_dup_api": 212,
+          "sites_added": 63,
+          "sites_skipped_dup_api": 156,
           "keys_renamed": 0,
-          "lives_added": 2,
-          "parses_added": 3,
+          "lives_added": 8,
+          "parses_added": 20,
           "ads_added": 0
         }
       },
       "after": {
-        "sites": 1757,
-        "lives": 47,
-        "parses": 214,
+        "sites": 1232,
+        "lives": 11,
+        "parses": 24,
         "ads": 65
       }
     },
     "jar_audit": {
-      "sites_total": 1757,
+      "sites_total": 1232,
       "origin_unknown": 7,
-      "rel_paths_fixed_sites": 0,
-      "jar_assigned": 102,
-      "ok_has_jar": 892,
-      "ok_class_in_topjar": 167,
-      "ok_cms_or_other": 532,
-      "unfixable_count": 166,
-      "combined_today": {
-        "rel_paths_fixed_passes": [
-          9,
-          164,
-          117,
-          0
-        ],
-        "jar_assigned_passes": [
-          411,
-          131,
-          102
-        ],
-        "note": "pass1 in build; pass2 rel_base trace; pass3 nested ext; pass4 prefer non-jovian origin. Final unfixable from last pass."
-      }
+      "rel_paths_fixed_sites": 573,
+      "jar_assigned": 413,
+      "ok_has_jar": 618,
+      "ok_class_in_topjar": 171,
+      "ok_cms_or_other": 434,
+      "unfixable_count": 9
     },
     "quality": {
-      "cms_total": 137,
-      "cms_ok": 19,
+      "cms_total": 106,
+      "cms_measured_ok": 19,
       "top5": [
-        {
-          "name": "360资源 [1080P·慢]",
-          "height": 1280,
-          "kbps_speed": 379
-        },
-        {
-          "name": "360采集 [1080P·慢]",
-          "height": 1280,
-          "kbps_speed": 331
-        },
-        {
-          "name": "大众 [1080P·慢]",
-          "height": 1280,
-          "kbps_speed": 292
-        },
-        {
-          "name": "360资源 [1080P·慢]",
-          "height": 1280,
-          "kbps_speed": 291
-        },
-        {
-          "name": "360资源刺桐 [1080P·慢]",
-          "height": 1280,
-          "kbps_speed": 278
-        }
+        "魔都动漫 [1080P·中]",
+        "魔都动漫刺桐 [1080P·中]",
+        "大众 [1080P·慢]",
+        "360资源 [1080P·慢]",
+        "360采集 [1080P·慢]"
       ]
-    }
+    },
+    "vs_yesterday": "no source status change (17/23 ok both days after 小马 retry); jovian all 1708->1730 sites; amygo TVLives channels 89->88; local totals unchanged 1232/11/24/65"
   }
 }
