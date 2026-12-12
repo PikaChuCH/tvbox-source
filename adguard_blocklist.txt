@@ -1,6 +1,6 @@
 ! Title: TVBox Ads Blocklist
 ! Description: 从 TVBox 聚合源 ads 字段合并的广告域名黑名单
-! Updated: 2026-12-11 16:19:35 +0800
+! Updated: 2026-12-12 03:04:49 +0000
 ! Count: 64
 ||static-mozai.4gtv.tv^
 ||mozai.4gtv.tv^
