@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "checked_at": "2026-12-19T03:04:12+00:00",
+  "date": "2026-12-20",
+  "checked_at": "2026-12-20T03:04:53+00:00",
   "sources": [
     {
       "name": "肥猫",
@@ -9,7 +9,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 40,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -19,7 +19,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 97,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -29,7 +29,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 234,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -39,7 +39,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 62,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -49,7 +49,7 @@
       "http_status": 200,
       "ok": false,
       "sites_count": 0,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -59,7 +59,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 54,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -68,8 +68,8 @@
       "kind": "single",
       "http_status": 200,
       "ok": true,
-      "sites_count": 126,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "sites_count": 127,
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -79,7 +79,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 298,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -89,7 +89,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 54,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -99,7 +99,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 32,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -109,7 +109,7 @@
       "http_status": 403,
       "ok": false,
       "sites_count": 0,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -119,7 +119,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 126,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -129,7 +129,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 90,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -139,7 +139,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 101,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -149,7 +149,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 46,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -159,7 +159,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 49,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -169,7 +169,7 @@
       "http_status": 403,
       "ok": false,
       "sites_count": 0,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -179,7 +179,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 68,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -189,7 +189,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 64,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -199,7 +199,7 @@
       "http_status": 200,
       "ok": false,
       "sites_count": 0,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -209,7 +209,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 20,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -218,8 +218,8 @@
       "kind": "single",
       "http_status": 200,
       "ok": true,
-      "sites_count": 1704,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "sites_count": 1705,
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     },
     {
@@ -229,7 +229,7 @@
       "http_status": 200,
       "ok": true,
       "sites_count": 18,
-      "checked_at": "2026-12-19T03:03:02.639+00:00",
+      "checked_at": "2026-12-20T03:03:37.611+00:00",
       "error": ""
     }
   ],
@@ -264,7 +264,7 @@
           "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/yingcang/video-recommended.json",
           "http_status": 0,
           "ok": false,
-          "error": "curl: (28) Operation timed out after 15002 milliseconds with 0 bytes received"
+          "error": "curl: (28) Operation timed out after 15001 milliseconds with 0 bytes received"
         },
         "raw": {
           "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/yingcang/video-recommended.json",
@@ -281,7 +281,7 @@
           "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/yingcang/video-full.json",
           "http_status": 0,
           "ok": false,
-          "error": "curl: (28) Operation timed out after 15000 milliseconds with 0 bytes received"
+          "error": "curl: (28) Operation timed out after 15002 milliseconds with 0 bytes received"
         },
         "raw": {
           "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/yingcang/video-full.json",
@@ -309,7 +309,7 @@
     }
   },
   "aggregators": {
-    "note": "compared vs 2026-12-18 snapshot",
+    "note": "compared vs 2026-12-19 snapshot",
     "jovian": {
       "count": 20,
       "added": [],
@@ -317,7 +317,7 @@
     },
     "xycvip": {
       "count": 9,
-      "updated_at": "2026-12-19 03:02:19",
+      "updated_at": "2026-12-20 02:37:15",
       "added": [],
       "removed": []
     }
@@ -329,7 +329,7 @@
     "ads": 65,
     "merge_extra": {
       "before": {
-        "sites": 1232,
+        "sites": 1233,
         "lives": 1,
         "parses": 4,
         "ads": 65
@@ -338,14 +338,14 @@
         "amygoTV/MyTV": {
           "sites_added": 7,
           "sites_skipped_dup_api": 17,
-          "keys_renamed": 2,
+          "keys_renamed": 3,
           "lives_added": 2,
           "parses_added": 0,
           "ads_added": 0
         },
         "hebijunge影视仓专版": {
-          "sites_added": 38,
-          "sites_skipped_dup_api": 111,
+          "sites_added": 37,
+          "sites_skipped_dup_api": 112,
           "keys_renamed": 5,
           "lives_added": 0,
           "parses_added": 0,
@@ -369,7 +369,7 @@
     },
     "jar_audit": {
       "sites_total": 1287,
-      "origin_unknown": 7,
+      "origin_unknown": 8,
       "rel_paths_fixed_sites": 569,
       "jar_assigned": 503,
       "ok_has_jar": 652,
@@ -379,7 +379,7 @@
     },
     "quality": {
       "cms_total": 106,
-      "cms_measured_ok": 16
+      "cms_measured_ok": 21
     }
   }
 }
